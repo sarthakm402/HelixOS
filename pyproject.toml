@@ -8,4 +8,4 @@ dependencies = [
 ]
 
 [project.scripts]
-helix = "frontend.terminal:main"
+helix = "frontend.terminal:main" 
